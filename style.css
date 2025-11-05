@@ -1,0 +1,64 @@
+body{
+    background-image: url('./brown-wooden-dock.jpg');
+    background-size: 1400px;
+    background-repeat: no-repeat;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.navb{
+    color: aliceblue;
+display: flex;
+justify-content:space-around;
+padding-right: 700px;
+padding-bottom: 90px;
+ padding-bottom: 0px;
+margin: 0;
+
+}
+.img{
+    display: flex;
+    justify-content:center;  
+     justify-content:left;
+      margin-left:690px ;    
+        margin-top: -20%; 
+         margin-bottom: 300px; 
+      width: 100px;height: 150px; 
+      border-radius: 50px; 
+}
+  .icon{
+    size: 20px;
+  }
+.navda{
+    color: aliceblue;
+    display: flex;
+    justify-content:space-around;
+    padding-right: 590px;
+
+}
+.hr{
+    padding-right: 700px;
+    margin: 0;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+li{
+    list-style-type: none;
+    
+}
+a{
+    text-decoration: none;
+    background-color: transparent;
+    color: aliceblue;
+}
+.button{
+    background-color: rgb(9, 101, 71);
+    color: rgb(0, 4, 7);
+    padding: 10px;
+    border-radius: 10px;
+}
